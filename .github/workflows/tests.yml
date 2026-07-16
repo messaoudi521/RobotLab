@@ -29,16 +29,12 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt pytest
-        working-directory: RobotLab
 
       - name: Run unit tests
         run: python -m pytest tests/ -v --tb=short
-        working-directory: RobotLab
 
       - name: Run smoke test (headless)
         run: python smoke_test.py
-        working-directory: RobotLab
 
       - name: Validate Jacobian
         run: python kinematics/jacobian_validation.py
-        working-directory: RobotLab
