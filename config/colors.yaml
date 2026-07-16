@@ -1,0 +1,16 @@
+colors:
+  robot_link:          "#2979FF"
+  robot_joint:         "#2979FF"
+  ee_path:             "#FF6F00"
+  frame_x:             "#EF5350"
+  frame_y:             "#66BB6A"
+  frame_z:             "#42A5F5"
+  screw_axis:          "#CE93D8"
+  jacobian_cols:       ["#FF4081", "#FFAB40", "#69F0AE", "#40C4FF", "#EA80FC"]
+  ellipsoid:           "#00E5FF"
+  workspace_cmap:      "plasma"
+  singularity_cmap:    "RdYlGn"
+  reach_good:          "#00E676"
+  reach_bad:           "#FF1744"
+  background_3d:       "#1a1a2e"
+  background_fig:      "#12121f"

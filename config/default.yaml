@@ -1,0 +1,13 @@
+simulation:
+  workspace_samples: 5000
+  ik_max_iterations: 100
+  ik_damping: 0.1
+  ik_tolerance_position: 0.001   # metres
+  ik_tolerance_rotation: 0.01    # radians
+  trajectory_steps: 60
+  trajectory_duration: 2.0       # seconds
+  singularity_threshold: 0.01    # min singular value below = singular
+
+logging:
+  level: DEBUG                   # DEBUG | INFO | WARNING | ERROR
+  file: logs/session.log

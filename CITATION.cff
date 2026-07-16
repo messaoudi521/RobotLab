@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "RobotLab: A Modular Research Framework for Serial Manipulator Analysis"
+message: "If you use RobotLab in your research, please cite this software."
+type: software
+
+authors:
+  - family-names: Messaoudi
+    given-names: Fouad
+
+version: 1.0
+date-released: 2026-07-16
+
+repository-code: "https://github.com/Messaoudi521/RobotLab"
+
+license: MIT

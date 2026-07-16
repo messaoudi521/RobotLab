@@ -1,0 +1,22 @@
+robot:
+  name: "KUKA youBot"
+  dof: 5
+  link_lengths:
+    L1: 0.147   # Base to Shoulder (m)
+    L2: 0.155   # Shoulder to Elbow
+    L3: 0.135   # Elbow to Wrist
+    L4: 0.081   # Wrist to Flange
+    L5: 0.137   # Flange to Gripper
+  joint_limits:
+    q1: { min: -2.95, max:  2.95 }
+    q2: { min: -1.13, max:  1.57 }
+    q3: { min: -2.64, max:  2.55 }
+    q4: { min: -1.79, max:  1.79 }
+    q5: { min: -2.92, max:  2.92 }
+  joint_types: [R, R, R, R, R]   # R=Revolute, P=Prismatic
+  joint_axes:
+    - [0, 0, 1]   # q1 Z-axis
+    - [0, 1, 0]   # q2 Y-axis
+    - [0, 1, 0]   # q3 Y-axis
+    - [0, 1, 0]   # q4 Y-axis
+    - [0, 0, 1]   # q5 Z-axis
