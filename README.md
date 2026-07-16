@@ -2,7 +2,7 @@
 
 **A Modular Research Framework for Serial Manipulator Analysis**
 
-[![Tests](https://github.com/Messaoudi521/RobotLab/actions/workflows/tests.yml/badge.svg)](https://github.com/Messaoudi521/RobotLab/actions)
+[![Tests](https://github.com/Messaoudi521/RobotLab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Messaoudi521/RobotLab/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 
 ---
